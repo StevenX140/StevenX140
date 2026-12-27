@@ -3,7 +3,7 @@
 > Builder of small, sharp things. Currently exploring what happens when code meets creativity.
 
 ## 🔭 What I'm working on
-- Project one: short one-line description
+- [FlutterPlay](https://stevenx140.github.io/flutterplay/): a 3D butterfly that lands on your fingertip when you pinch in front of your webcam ([code](https://github.com/StevenX140/flutterplay))
 - Project two: short one-line description
 
 ## 🌱 What I'm learning
