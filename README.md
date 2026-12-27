@@ -4,7 +4,7 @@
 
 ## 🔭 What I'm working on
 - [FlutterPlay](https://stevenx140.github.io/flutterplay/): a 3D butterfly that lands on your fingertip when you pinch in front of your webcam ([code](https://github.com/StevenX140/flutterplay))
-- Project two: short one-line description
+- [GestureFlow](https://stevenx140.github.io/gesture-flow/): follows both your hands through your webcam, gives every finger its own color and names your gestures live ([code](https://github.com/StevenX140/gesture-flow))
 
 ## 🌱 What I'm learning
 - Topic one
