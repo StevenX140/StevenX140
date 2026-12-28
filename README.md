@@ -6,6 +6,7 @@
 - [FlutterPlay](https://stevenx140.github.io/flutterplay/): a 3D butterfly that lands on your fingertip when you pinch in front of your webcam ([code](https://github.com/StevenX140/flutterplay))
 - [GestureFlow](https://stevenx140.github.io/gesture-flow/): follows both your hands through your webcam, gives every finger its own color and names your gestures live ([code](https://github.com/StevenX140/gesture-flow))
 - [Atelier Noma](https://stevenx140.github.io/atelier-noma/): a concept website for a fictional architecture and interior design studio ([code](https://github.com/StevenX140/atelier-noma))
+- [MetricFlow](https://stevenx140.github.io/metricflow-dashboard/): a SaaS analytics dashboard with interactive charts, customer filters and CSV export, on fictional data ([code](https://github.com/StevenX140/metricflow-dashboard))
 
 ## 🌱 What I'm learning
 - Topic one
