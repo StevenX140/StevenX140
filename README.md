@@ -8,6 +8,7 @@
 - [Atelier Noma](https://stevenx140.github.io/atelier-noma/): a concept website for a fictional architecture and interior design studio ([code](https://github.com/StevenX140/atelier-noma))
 - [MetricFlow](https://stevenx140.github.io/metricflow-dashboard/): a SaaS analytics dashboard with interactive charts, customer filters and CSV export, on fictional data ([code](https://github.com/StevenX140/metricflow-dashboard))
 - [AUREL](https://stevenx140.github.io/aurel-ecommerce/): a storefront for a fictional home objects brand, with filters, a wishlist, a full demo checkout and drawings that show each piece to scale ([code](https://github.com/StevenX140/aurel-ecommerce))
+- [FORGE COFFEE](https://stevenx140.github.io/forge-coffee/): a website for a fictional Athens coffee roastery, with a menu you can filter, a working cart and a scroll story told through four temperatures ([code](https://github.com/StevenX140/forge-coffee))
 
 ## 🌱 What I'm learning
 - **Hand tracking in the browser:** using MediaPipe to turn a webcam into a controller, no mouse needed
