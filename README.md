@@ -9,8 +9,10 @@
 - [MetricFlow](https://stevenx140.github.io/metricflow-dashboard/): a SaaS analytics dashboard with interactive charts, customer filters and CSV export, on fictional data ([code](https://github.com/StevenX140/metricflow-dashboard))
 
 ## 🌱 What I'm learning
-- Topic one
-- Topic two
+- **Hand tracking in the browser:** using MediaPipe to turn a webcam into a controller, no mouse needed
+- **3D on the web:** bringing models to life with Three.js and React Three Fiber
+- **Motion design:** finding the timing that makes an interface feel alive without getting in the way
+- **Accessible interfaces:** building pages that work for everyone, and testing that they really do
 
 ## 🧰 Tech I use
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
