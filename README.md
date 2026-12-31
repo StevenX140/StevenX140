@@ -29,5 +29,4 @@
 - Hackathons and side projects
 
 ## 📫 Get in touch
-- Email: your@email.com
-- Website: https://your-site.example
+- Portfolio: [stevenx140.github.io](https://stevenx140.github.io)
